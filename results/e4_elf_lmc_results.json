@@ -1,0 +1,247 @@
+{
+  "vol10_oof_lifted_edge_metrics": {
+    "hgb": {
+      "auc": 0.972274759424976,
+      "ap": 0.976635535702303,
+      "brier": 0.06581931713281401,
+      "logloss": 0.2087417070974113
+    },
+    "rf": {
+      "auc": 0.9718428749910164,
+      "ap": 0.976135159326159,
+      "brier": 0.06612538330981838,
+      "logloss": 0.21093647113147984
+    }
+  },
+  "variants": {
+    "E4_elf_LMC_RF_d2": {
+      "frozen_cfg": {
+        "beta_loc": 0.7,
+        "beta_lift": 0.65,
+        "w_lift": 0.15,
+        "vol10_oof_gaec_vi": 0.3334,
+        "vol10_oof_split": 0.2466,
+        "vol10_oof_merge": 0.0867,
+        "active_lifted_edges_vol10": 1392832,
+        "vol10_oof_kl_vi": 0.3375
+      },
+      "active_lifted_edges_vol11": 838074,
+      "vol11_gaec": {
+        "mean_vi": 0.4654,
+        "std_vi": 0.161,
+        "mean_split": 0.2798,
+        "mean_merge": 0.1856,
+        "mean_arand": 0.0936,
+        "mean_cremi": 0.2067,
+        "per_block_vi": [
+          0.37592,
+          0.43251,
+          0.44243,
+          0.60525,
+          0.54339,
+          0.73549,
+          0.20843,
+          0.38006
+        ]
+      },
+      "vol11_gaec_kl": {
+        "mean_vi": 0.4736,
+        "std_vi": 0.1644,
+        "mean_split": 0.3012,
+        "mean_merge": 0.1724,
+        "mean_arand": 0.1006,
+        "mean_cremi": 0.2165,
+        "per_block_vi": [
+          0.3757,
+          0.4445,
+          0.42767,
+          0.60505,
+          0.6266,
+          0.71538,
+          0.21001,
+          0.38405
+        ]
+      },
+      "timing_vol11_s": {
+        "lifted_feat_s": 9.25,
+        "lifted_pred_s": 0.99,
+        "solve_gaec_s": 1.34,
+        "solve_gaec_kl_s": 15.77,
+        "total_gaec_s": 11.58,
+        "total_gaec_kl_s": 26.01
+      }
+    },
+    "E4_elf_LMC_RF_d3": {
+      "frozen_cfg": {
+        "beta_loc": 0.65,
+        "beta_lift": 0.65,
+        "w_lift": 0.15,
+        "vol10_oof_gaec_vi": 0.3467,
+        "vol10_oof_split": 0.2571,
+        "vol10_oof_merge": 0.0896,
+        "active_lifted_edges_vol10": 1619462,
+        "vol10_oof_kl_vi": 0.3649
+      },
+      "active_lifted_edges_vol11": 969141,
+      "vol11_gaec": {
+        "mean_vi": 0.4651,
+        "std_vi": 0.1532,
+        "mean_split": 0.2836,
+        "mean_merge": 0.1814,
+        "mean_arand": 0.092,
+        "mean_cremi": 0.2049,
+        "per_block_vi": [
+          0.3677,
+          0.43201,
+          0.43689,
+          0.58327,
+          0.55303,
+          0.73107,
+          0.23344,
+          0.38318
+        ]
+      },
+      "vol11_gaec_kl": {
+        "mean_vi": 0.4671,
+        "std_vi": 0.1502,
+        "mean_split": 0.2979,
+        "mean_merge": 0.1691,
+        "mean_arand": 0.0949,
+        "mean_cremi": 0.209,
+        "per_block_vi": [
+          0.37058,
+          0.455,
+          0.42862,
+          0.5569,
+          0.59384,
+          0.71467,
+          0.23345,
+          0.38337
+        ]
+      },
+      "timing_vol11_s": {
+        "lifted_feat_s": 9.25,
+        "lifted_pred_s": 0.99,
+        "solve_gaec_s": 1.36,
+        "solve_gaec_kl_s": 15.36,
+        "total_gaec_s": 11.6,
+        "total_gaec_kl_s": 25.6
+      }
+    },
+    "E4_elf_LMC_HGB_d2": {
+      "frozen_cfg": {
+        "beta_loc": 0.6,
+        "beta_lift": 0.65,
+        "w_lift": 0.15,
+        "vol10_oof_gaec_vi": 0.347,
+        "vol10_oof_split": 0.2257,
+        "vol10_oof_merge": 0.1213,
+        "active_lifted_edges_vol10": 1411913,
+        "vol10_oof_kl_vi": 0.3498
+      },
+      "active_lifted_edges_vol11": 849266,
+      "vol11_gaec": {
+        "mean_vi": 0.4552,
+        "std_vi": 0.1678,
+        "mean_split": 0.2454,
+        "mean_merge": 0.2098,
+        "mean_arand": 0.0939,
+        "mean_cremi": 0.2047,
+        "per_block_vi": [
+          0.3361,
+          0.47834,
+          0.40396,
+          0.61063,
+          0.5493,
+          0.71633,
+          0.19421,
+          0.35307
+        ]
+      },
+      "vol11_gaec_kl": {
+        "mean_vi": 0.4632,
+        "std_vi": 0.1716,
+        "mean_split": 0.2639,
+        "mean_merge": 0.1993,
+        "mean_arand": 0.1023,
+        "mean_cremi": 0.2156,
+        "per_block_vi": [
+          0.33281,
+          0.4695,
+          0.4109,
+          0.61434,
+          0.63359,
+          0.69031,
+          0.19453,
+          0.35977
+        ]
+      },
+      "timing_vol11_s": {
+        "lifted_feat_s": 9.25,
+        "lifted_pred_s": 0.58,
+        "solve_gaec_s": 1.31,
+        "solve_gaec_kl_s": 16.05,
+        "total_gaec_s": 11.14,
+        "total_gaec_kl_s": 25.88
+      }
+    },
+    "E4_elf_LMC_HGB_d3": {
+      "frozen_cfg": {
+        "beta_loc": 0.6,
+        "beta_lift": 0.65,
+        "w_lift": 0.15,
+        "vol10_oof_gaec_vi": 0.3394,
+        "vol10_oof_split": 0.2414,
+        "vol10_oof_merge": 0.098,
+        "active_lifted_edges_vol10": 1667551,
+        "vol10_oof_kl_vi": 0.3345
+      },
+      "active_lifted_edges_vol11": 998396,
+      "vol11_gaec": {
+        "mean_vi": 0.4621,
+        "std_vi": 0.1577,
+        "mean_split": 0.26,
+        "mean_merge": 0.2021,
+        "mean_arand": 0.0925,
+        "mean_cremi": 0.2049,
+        "per_block_vi": [
+          0.35995,
+          0.46453,
+          0.41049,
+          0.58977,
+          0.56939,
+          0.7168,
+          0.21846,
+          0.3674
+        ]
+      },
+      "vol11_gaec_kl": {
+        "mean_vi": 0.4683,
+        "std_vi": 0.1722,
+        "mean_split": 0.2745,
+        "mean_merge": 0.1938,
+        "mean_arand": 0.0966,
+        "mean_cremi": 0.2108,
+        "per_block_vi": [
+          0.35038,
+          0.46143,
+          0.41824,
+          0.59503,
+          0.59964,
+          0.75061,
+          0.21043,
+          0.36053
+        ]
+      },
+      "timing_vol11_s": {
+        "lifted_feat_s": 9.25,
+        "lifted_pred_s": 0.58,
+        "solve_gaec_s": 1.37,
+        "solve_gaec_kl_s": 16.68,
+        "total_gaec_s": 11.2,
+        "total_gaec_kl_s": 26.51
+      }
+    }
+  },
+  "wall_seconds": 972.18
+}

@@ -1,0 +1,14 @@
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.ckpt
+*.pt
+*.pth
+*.png
+*.jpg
+__pycache__/
+.DS_Store
