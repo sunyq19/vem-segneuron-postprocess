@@ -1,0 +1,110 @@
+{
+  "true_H_G_given_V_vol10_B1_B8": 0.01182,
+  "stage1_connectivity": {
+    "raw_clusters": 14358,
+    "base_cc": 14438,
+    "diff": 80
+  },
+  "stage1_baseline": {
+    "all": {
+      "vi_total": 0.3062,
+      "vi_split": 0.2212,
+      "vi_merge": 0.0849
+    },
+    "fold0_B1_B4": {
+      "vi_total": 0.1634,
+      "vi_split": 0.0903,
+      "vi_merge": 0.0731
+    },
+    "fold1_B5_B8": {
+      "vi_total": 0.449,
+      "vi_split": 0.3522,
+      "vi_merge": 0.0968
+    },
+    "base_cc_all": {
+      "vi_total": 0.3052,
+      "vi_split": 0.2214,
+      "vi_merge": 0.0838
+    }
+  },
+  "contacts_in_gt_bbox": 366913,
+  "unique_pairs_in_gt_bbox": 63647,
+  "budgets": {
+    "ALL_1hop_Z_in_GT": {
+      "n_cands": 366913,
+      "n_pos": 7366,
+      "n_neg": 272135,
+      "global_vi": 0.1557,
+      "global_g_ref": 0.1505,
+      "strict_2fold_buf_vi": 0.1579,
+      "strict_2fold_buf_g_ref": 0.1483,
+      "fold0_vi": 0.1299,
+      "fold1_vi": 0.186
+    },
+    "area_ge_10px": {
+      "n_cands": 340578,
+      "n_pos": 6942,
+      "n_neg": 253403,
+      "global_vi": 0.1569,
+      "global_g_ref": 0.1493,
+      "strict_2fold_buf_vi": 0.159,
+      "strict_2fold_buf_g_ref": 0.1472,
+      "fold0_vi": 0.1299,
+      "fold1_vi": 0.1882
+    },
+    "area_ge_20px": {
+      "n_cands": 313411,
+      "n_pos": 6560,
+      "n_neg": 233552,
+      "global_vi": 0.1574,
+      "global_g_ref": 0.1488,
+      "strict_2fold_buf_vi": 0.1597,
+      "strict_2fold_buf_g_ref": 0.1465,
+      "fold0_vi": 0.1306,
+      "fold1_vi": 0.1887
+    },
+    "top_20000_prio": {
+      "n_cands": 20000,
+      "n_pos": 712,
+      "n_neg": 14755,
+      "global_vi": 0.2212,
+      "global_g_ref": 0.085,
+      "strict_2fold_buf_vi": 0.222,
+      "strict_2fold_buf_g_ref": 0.0842,
+      "fold0_vi": 0.1518,
+      "fold1_vi": 0.2921
+    },
+    "top_10000_prio": {
+      "n_cands": 10000,
+      "n_pos": 405,
+      "n_neg": 7290,
+      "global_vi": 0.2355,
+      "global_g_ref": 0.0707,
+      "strict_2fold_buf_vi": 0.236,
+      "strict_2fold_buf_g_ref": 0.0702,
+      "fold0_vi": 0.1535,
+      "fold1_vi": 0.3185
+    },
+    "top_5000_prio": {
+      "n_cands": 5000,
+      "n_pos": 207,
+      "n_neg": 3623,
+      "global_vi": 0.2443,
+      "global_g_ref": 0.0619,
+      "strict_2fold_buf_vi": 0.2454,
+      "strict_2fold_buf_g_ref": 0.0608,
+      "fold0_vi": 0.1551,
+      "fold1_vi": 0.3357
+    }
+  },
+  "mnet_W_check": {
+    "shape": [
+      4,
+      64
+    ],
+    "rank": 4,
+    "W_Pperp_norm": 1.738278121196722e-15
+  },
+  "throughput_windows_per_sec_1gpu": 34.73,
+  "wall_seconds": 18.56
+}
